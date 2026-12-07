@@ -24,6 +24,7 @@ func execPacman(cmd []string, branch string) {
 	//fmt.Println()
 	fmt.Println(theme.Theme(branch) + branch + theme.Theme(""))
 	fmt.Println()
+	//fmt.Println("# /usr/bin/pacman", cmd)
 
 	run := exec.Command("/usr/bin/pacman", cmd...) //, "--debug")
 	run.Stdout = os.Stdout

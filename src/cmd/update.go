@@ -112,7 +112,7 @@ func createConfigPacman(directory string, repos []string) error {
 		return err
 	}
 	defer f.Close()
-	content := "[options]\nDBPath = " + directory + "\nColor\n\n"
+	content := "[options]\nDBPath = " + directory + "\nSigLevel = Required DatabaseOptional\nColor\n\n"
 	for _, repo := range repos {
 		content = content + "[" + repo + "]\n"
 	}
